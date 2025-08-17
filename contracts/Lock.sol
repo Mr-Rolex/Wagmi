@@ -81,8 +81,8 @@ contract WagmiDAO {
         } else if (p.rejections >= REQUIRED_VOTES) {
             p.status = ProposalStatus.Failed;
             failedProposals.push(proposalId);
-           
         }
+    }
 
     function remove_Admin(address admin) external onlyAdmin {
         require(isAdmin[admin], "Not an admin");
